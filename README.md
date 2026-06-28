@@ -2,7 +2,7 @@
 
 ## Python Backend Developer
 
-Backend Developer with **4.6+ years of experience** in building scalable web applications using Python and modern backend technologies.
+I enjoy building scalable backend applications and continuously learning new technologies.
 
 ---
 
