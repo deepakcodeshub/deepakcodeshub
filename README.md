@@ -1,80 +1,47 @@
-# Hi 👋, I'm Deepak Nishad
+# Hi, I'm Deepak Nishad 👋
 
-## Python Backend Developer
+**Python Backend Developer at UST** based in Bengaluru, India.
 
-I enjoy building scalable backend applications and continuously learning new technologies.
+I build backend applications and APIs with Python, focusing on clean architecture, reliable data handling, and maintainable code. My current interests include cloud engineering, system design, and machine learning with Python.
 
----
+## Featured Project
 
-## 👨‍💻 About Me
+### [Grocery Store Management System](https://github.com/deepakcodeshub/python_projects_grocery_webapp)
 
-- 💼 Python Backend Developer at UST
-- 🌍 Based in Bangalore, India
-- 🚀 Passionate about Backend Development, Cloud, and System Design
-- 📚 Currently learning Machine Learning with Python
+A three-tier web application for managing grocery products and customer orders.
 
----
+- **Backend:** Python and Flask
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript, and Bootstrap
+- **Focus:** Product management, order workflows, validation, and database-backed operations
 
-## 🛠️ Tech Stack
+## Core Skills
 
-### Languages
-- Python
+- **Languages:** Python
+- **Backend:** Django, Flask, FastAPI
+- **Databases:** PostgreSQL, MySQL, MongoDB
+- **Cloud & DevOps:** AWS, Docker, Azure DevOps, Jenkins
+- **Developer Tools:** Git, GitHub, Postman, Swagger/OpenAPI
 
-### Frameworks
-- Django
-- Flask
-- FastAPI
+## Professional Focus
 
-### Databases
-- PostgreSQL
-- MySQL
-- MongoDB
+- Designing and building REST APIs
+- Developing database-backed backend services
+- Writing maintainable, well-structured Python
+- Containerization and cloud deployment
+- Learning system design and scalable architecture
 
-### Cloud & DevOps
-- AWS
-- Docker
-- Azure DevOps
-- Jenkins
+## Currently Learning
 
-### Tools
-- Git
-- GitHub
-- Postman
-- Swagger
-
----
-
-## 📜 Certifications
-
-- ✅ Python Developer Certification – freeCodeCamp
-- ✅ English B1 for Developers – freeCodeCamp
-
----
-
-## 🌱 Currently Learning
-
-- Machine Learning with Python
 - System Design
-- Data Structures & Algorithms
+- Data Structures and Algorithms
+- Machine Learning with Python
 
----
+## Certifications
 
-## 📫 Connect with Me
+- Python Developer Certification — freeCodeCamp
+- English B1 for Developers — freeCodeCamp
 
-- LinkedIn: https://www.linkedin.com/in/deepak-nishad-python-developer/
+## Connect
 
-
-<!--
-**deepakcodeshub/deepakcodeshub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/deepak-nishad-python-developer/) · [GitHub](https://github.com/deepakcodeshub)
